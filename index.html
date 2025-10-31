@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Nuva — приватный мессенджер нового поколения</title>
+    <meta name="description" content="Nuva — супер новый и приватный мессенджер. Молниеносные чаты, сквозное шифрование, невидимая защита. Добро пожаловать в общение будущего." />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-canvas" aria-hidden="true">
+      <div class="bg-radial"></div>
+      <div class="bg-grid"></div>
+      <canvas id="stars" class="bg-stars"></canvas>
+    </div>
+
+    <header class="site-header">
+      <div class="container">
+        <a href="#top" class="brand" aria-label="Nuva">
+          <svg viewBox="0 0 64 64" class="logo" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="g" x1="0" x2="1" y1="0" y2="1">
+                <stop offset="0%" stop-color="#7c3aed" />
+                <stop offset="100%" stop-color="#22d3ee" />
+              </linearGradient>
+            </defs>
+            <rect x="6" y="6" width="52" height="52" rx="14" fill="url(#g)" />
+            <path d="M20 42V22l12 12 12-12v20" fill="none" stroke="#0b0f17" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="wordmark">Nuva</span>
+        </a>
+        <nav class="nav">
+          <a class="nav-link" href="#about">О Nuva</a>
+          <a class="nav-link" href="#features">Возможности</a>
+          <a class="nav-link" href="#privacy">Приватность</a>
+          <a class="nav-link" href="#download">Скачать</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero container" aria-label="Презентация Nuva">
+        <div class="hero-typed reveal" aria-live="polite">
+          <span id="typed"></span><span class="caret"></span>
+        </div>
+        <h1 class="hero-title reveal">
+          Nuva — общение, которому
+          <span class="accent">можно доверять</span>
+        </h1>
+        <p class="hero-subtitle reveal">
+          Молниеносные чаты, сквозное шифрование и элегантный минимализм. Nuva создаёт пространство, где слова слышат только те, кому они адресованы.
+        </p>
+        <div class="cta-row reveal">
+          <a href="#download" class="btn btn-primary btn-download">Скачать</a>
+          <a href="#features" class="btn btn-ghost">Узнать больше</a>
+        </div>
+        <div class="kpis reveal" aria-label="Показатели Nuva">
+          <div class="kpi">
+            <div class="num" data-count="1200">0</div>
+            <div class="label">ч/к тестов безопасности</div>
+          </div>
+          <div class="kpi">
+            <div class="num" data-count="99">0</div>
+            <div class="label">.9% доставки сообщений</div>
+          </div>
+          <div class="kpi">
+            <div class="num" data-count="24">0</div>
+            <div class="label">мс средняя задержка</div>
+          </div>
+        </div>
+        <div class="hero-preview reveal" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-head">
+              <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+              <span class="title">Nuva • secure chat</span>
+            </div>
+            <div class="chat" id="demo-chat">
+              <div class="msg in with-tail">
+                <span class="avatar" aria-hidden="true">N</span>
+                <span>Привет! Это Nuva — мессенджер, который уважает ваше молчание.</span>
+              </div>
+              <div class="msg out with-tail">
+                <span>Как звучит приватность?</span>
+              </div>
+              <div class="msg in">
+                <span>Тише, чем шёпот. Сквозное шифрование и минимум метаданных.</span>
+              </div>
+              <div class="msg out">
+                <span>Ок. А скорость?</span>
+              </div>
+              <div class="msg in">
+                <span>Доставим быстрее, чем вы моргнёте. И оффлайн‑очередь — тоже.</span>
+              </div>
+              <div class="typing in"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section container">
+        <div class="section-head">
+          <h2 class="section-title reveal">Что такое Nuva</h2>
+          <p class="section-subtitle reveal">
+            Nuva — это новая культура общения: чистая форма приватности, скорость и приятная тишина интерфейса. Мы убрали шум, оставили смысл.
+          </p>
+        </div>
+        <div class="badges">
+          <a class="badge reveal" href="#features">
+            <span class="badge-icon">⚡</span>
+            <span class="badge-text">Молниеносные чаты</span>
+          </a>
+          <a class="badge reveal" href="#privacy">
+            <span class="badge-icon">🛡️</span>
+            <span class="badge-text">Сквозная защита</span>
+          </a>
+          <a class="badge reveal" href="#design">
+            <span class="badge-icon">🎛️</span>
+            <span class="badge-text">Минималистичный дизайн</span>
+          </a>
+          <a class="badge reveal" href="#download">
+            <span class="badge-icon">⬇️</span>
+            <span class="badge-text">Готов к старту</span>
+          </a>
+        </div>
+      </section>
+
+      <section id="features" class="section container">
+        <div class="cards">
+          <article class="card reveal">
+            <h3>Скорость без компромиссов</h3>
+            <p>Отправляйте и получайте сообщения мгновенно — Nuva оптимизирован под реальное общение: быстрое, лёгкое, без задержек.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Фокус на важном</h3>
+            <p>Интерфейс без визуального шума. Только вы, собеседник и смысл. Остальное — на расстоянии одного жеста.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Голос и видео</h3>
+            <p>Кристально чистые звонки и видео, где приватность вшита в протокол, а не в настройки.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Кроссплатформенность</h3>
+            <p>Ваши разговоры — с вами везде: телефон, планшет, ноутбук. Одинаково быстро и красиво.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Эфемерные чаты</h3>
+            <p>Сообщения могут исчезать по правилу: ваш след — только у вас.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Гибкие профили</h3>
+            <p>Никаких лишних данных. Вы управляете тем, что видят другие.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Умные уведомления</h3>
+            <p>Только важное. Сигнал — без шума. В нужное время, в нужном месте.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Оффлайн режим</h3>
+            <p>Пишите без сети — Nuva синхронизирует и доставит всё позже.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="privacy" class="section container">
+        <div class="split">
+          <div class="split-col reveal">
+            <h2>Приватность — не режим, а основа</h2>
+            <p>Сквозное шифрование по умолчанию. Метаданные сведены к минимуму. Никаких посторонних глаз, никаких скрытых компромиссов.</p>
+            <ul class="list">
+              <li>Ключи — только на ваших устройствах</li>
+              <li>Эфемерные сообщения и исчезающие медиа</li>
+              <li>Нулевые знания о содержимом на серверах</li>
+            </ul>
+          </div>
+          <div class="split-col reveal">
+            <div class="privacy-card advanced">
+              <canvas id="orbits"></canvas>
+              <div class="pulse"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="design" class="section container">
+        <div class="section-head">
+          <h2 class="section-title reveal">Дизайн, который не мешает</h2>
+          <p class="section-subtitle reveal">Тонкие тени, стеклянные поверхности и неоновые акценты — эстетика, которая подчёркивает содержание.</p>
+        </div>
+        <div class="showcase reveal">
+          <canvas id="network" aria-hidden="true"></canvas>
+        </div>
+      </section>
+
+      <section id="technology" class="section container">
+        <div class="section-head">
+          <h2 class="section-title reveal">Технологии Nuva</h2>
+          <p class="section-subtitle reveal">Современные протоколы, сквозное шифрование и оптимизированная маршрутизация.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <h3>End‑to‑End по умолчанию</h3>
+            <p>Ключи создаются локально и не покидают устройства. Сервер — просто почтальон.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Метаданные под контролем</h3>
+            <p>Минимизируем логи и скрываем поведенческие отпечатки, чтобы защитить контекст.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Оптимизированные доставки</h3>
+            <p>Маршрутизация с приоритетом низкой задержки — сообщения приходят раньше, чем вы моргнёте.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Защита от атак</h3>
+            <p>Механизмы rate‑limit, подтверждения целостности и анти‑spoofing на каждом шаге.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="trust" class="section container">
+        <div class="section-head">
+          <h2 class="section-title reveal">Доверяют и проверяют</h2>
+          <p class="section-subtitle reveal">Аудиты, соответствия и отзывы пользователей.</p>
+        </div>
+        <div class="badges logos reveal" aria-label="Логотипы и бейджи">
+          <div class="badge"><span class="badge-text">AUDIT: VeritasSec</span></div>
+          <div class="badge"><span class="badge-text">OWASP Top‑10 Neutral</span></div>
+          <div class="badge"><span class="badge-text">GDPR Ready</span></div>
+          <div class="badge"><span class="badge-text">Zero‑Knowledge</span></div>
+        </div>
+        <div class="testimonials">
+          <blockquote class="quote reveal" data-tilt>
+            «Nuva показала задержку ниже 30 мс на нашей глобальной сети. Впечатляет.» — CTO CloudEdge
+          </blockquote>
+          <blockquote class="quote reveal" data-tilt>
+            «Редкий случай, когда приватность — дефолт, а UX — без компромиссов.» — Продуктовый дизайнер
+          </blockquote>
+        </div>
+      </section>
+
+      <section id="roadmap" class="section container">
+        <div class="section-head">
+          <h2 class="section-title reveal">Дорожная карта</h2>
+          <p class="section-subtitle reveal">Прозрачные шаги к релизу и развитию.</p>
+        </div>
+        <ol class="timeline">
+          <li class="reveal"><span>Q4 · Ядро шифрования v1</span><small>Завершено</small></li>
+          <li class="reveal"><span>Q1 · Голос/Видео бета</span><small>В процессе</small></li>
+          <li class="reveal"><span>Q2 · Клиенты iOS/Android</span><small>Готово к релизу</small></li>
+          <li class="reveal"><span>Q3 · Десктоп и плагины</span><small>В планах</small></li>
+        </ol>
+      </section>
+
+      <section id="why" class="section container">
+        <div class="section-head">
+          <h2 class="section-title reveal">Почему Nuva</h2>
+          <p class="section-subtitle reveal">Там, где другие добавляют настройки, мы создаём правильные дефолты.</p>
+        </div>
+        <div class="badges">
+          <div class="badge reveal"><span class="badge-icon">🔒</span><span class="badge-text">Приватность по умолчанию</span></div>
+          <div class="badge reveal"><span class="badge-icon">🚀</span><span class="badge-text">Скорость на практике</span></div>
+          <div class="badge reveal"><span class="badge-icon">✨</span><span class="badge-text">Чистый UX</span></div>
+          <div class="badge reveal"><span class="badge-icon">🌍</span><span class="badge-text">Везде с вами</span></div>
+        </div>
+      </section>
+
+      <section id="faq" class="section container">
+        <div class="section-head">
+          <h2 class="section-title reveal">FAQ</h2>
+          <p class="section-subtitle reveal">Коротко о важном.</p>
+        </div>
+        <div class="faq">
+          <div class="faq-item reveal">
+            <div class="faq-q">Как Nuva обеспечивает приватность? <span>+</span></div>
+            <div class="faq-a">Сквозное шифрование, минимизация метаданных и локальные ключи — приватность не опция, а стандарт.</div>
+          </div>
+          <div class="faq-item reveal">
+            <div class="faq-q">Есть ли исчезающие сообщения? <span>+</span></div>
+            <div class="faq-a">Да. Эфемерные чаты удаляют содержимое по таймеру или событию.</div>
+          </div>
+          <div class="faq-item reveal">
+            <div class="faq-q">Работает ли без сети? <span>+</span></div>
+            <div class="faq-a">Пишите оффлайн — синхронизация пройдёт при появлении соединения.</div>
+          </div>
+        </div>
+      </section>
+
+      <section id="download" class="section container">
+        <div class="cta-panel reveal">
+          <h2>Готовы перейти на Nuva?</h2>
+          <p>Выберите платформу и начните общение будущего уже сегодня.</p>
+          <div class="stores">
+            <a class="store" href="#" aria-label="Скачать для iOS"> iOS</a>
+            <a class="store" href="#" aria-label="Скачать для Android">Android</a>
+            <a class="store" href="#" aria-label="Скачать для Windows">Windows</a>
+            <a class="store" href="#" aria-label="Скачать для macOS">macOS</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <span>© <span id="y"></span> Nuva</span>
+        <nav class="foot">
+          <a href="#about">О проекте</a>
+          <a href="#privacy">Приватность</a>
+          <a href="#download">Скачать</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script defer src="app.js"></script>
+  </body>
+  </html>
+
+
